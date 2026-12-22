@@ -53,7 +53,8 @@ Son claves del código: un nombre distinto, incluso con tilde (`Unión Norte`), 
 
 ## Sanciones
 
-- La sanción empieza en la fecha siguiente a la registrada y avanza según los días de `FX`.
+- La sanción empieza en la fecha siguiente a la registrada. Una fecha cuenta como cumplida cuando es menor o
+  igual a `D.f`, es decir, cuando sus resultados están cargados.
 - El código interpreta el texto, así que respeta estos formatos:
   - `2 fechas o $10.000`: puede pagar para volver antes.
   - `2 fechas y $10.000`: cumple y además paga.
@@ -62,7 +63,7 @@ Son claves del código: un nombre distinto, incluso con tilde (`Unión Norte`), 
   No hace falta cambiar `Vigente` cuando se cumple: la app lo calcula.
 - Deja la serie en `""`, como en las actuales. Si una sola la trae, aparecen los filtros por serie.
 - **Si se suspende una fecha**, corre los días en `FX` desde esa fecha y actualiza la nota del Fixture.
-  Si no, la app cuenta como cumplida una fecha que no se jugó. Confirma antes los días nuevos.
+  Así el regreso de los sancionados muestra el día correcto. Confirma antes los días nuevos.
 
 ## Recálculo y verificación
 
